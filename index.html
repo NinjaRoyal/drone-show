@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drone Light Show</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="lockScreen">
+        <h2>ACCESS RESTRICTED</h2>
+        <p>Something special is waiting for you.</p>
+
+        <input type="password" id="password"
+               placeholder="Enter secret password">
+
+        <button id="unlock">UNLOCK</button>
+        <p id="message"></p>
+    </div>
+
+    <canvas id="droneCanvas"></canvas>
+
+    <div id="status"></div>
+
+    <button id="replay" hidden>REPLAY SHOW</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
